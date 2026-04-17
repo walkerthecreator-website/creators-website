@@ -1,29 +1,78 @@
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WalkerTheCreator | Home</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 
-<style>
-  body {
-    font-family: 'Press Start 2P', cursive;
-    background-color: #313131; /* Dark gray like Minecraft UI */
-    color: white;
-    image-rendering: pixelated; /* Keeps images sharp and blocky */
-  }
+    <style>
+        body {
+            font-family: 'Press Start 2P', cursive;
+            background-color: #313131; /* Minecraft gray */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
 
-  /* Make your links look like Minecraft buttons */
-  .mc-button {
-    display: inline-block;
-    padding: 15px;
-    margin: 10px;
-    background-color: #AAAAAA;
-    border: 4px solid #000000;
-    box-shadow: inset -4px -4px #555555, inset 4px 4px #FFFFFF;
-    text-decoration: none;
-    color: black;
-    font-size: 12px;
-  }
+        h1 {
+            color: #ffffa0; /* Minecraft yellow heading */
+            text-shadow: 4px 4px #000;
+            font-size: 20px;
+            margin-top: 40px;
+        }
 
-  .mc-button:hover {
-    background-color: #bcbec0;
-    color: #ffffa0; /* That yellow hover text from the game */
-  }
-</style>
+        .nav-container {
+            margin: 30px 0;
+        }
 
+        /* Minecraft Button Style */
+        .mc-button {
+            display: block;
+            width: 80%;
+            max-width: 300px;
+            margin: 10px auto;
+            padding: 15px;
+            background-color: #AAAAAA;
+            border: 4px solid #000;
+            box-shadow: inset -4px -4px #555, inset 4px 4px #FFF;
+            text-decoration: none;
+            color: black;
+            font-size: 10px;
+        }
+
+        .mc-button:hover {
+            background-color: #bcbec0;
+            color: #ffffa0;
+        }
+
+        .video-section {
+            margin-top: 40px;
+            border: 4px solid #555;
+            padding: 10px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>WALKER THE CREATOR</h1>
+    <p style="font-size: 10px;">Minecraft YouTuber & Creator</p>
+
+    <div class="nav-container">
+        <a href="index.html" class="mc-button">HOME</a>
+        <a href="videos.html" class="mc-button">MY VIDEOS</a>
+        <a href="setup.html" class="mc-button">GEAR & SETUP</a>
+    </div>
+
+    <div class="video-section">
+        <p style="font-size: 8px;">LATEST VIDEO</p>
+        <div style="background: #000; width: 280px; height: 150px; display: flex; align-items: center; justify-content: center; font-size: 8px;">
+            VIDEO EMBED HERE
+        </div>
+    </div>
+
+</body>
+</html>
